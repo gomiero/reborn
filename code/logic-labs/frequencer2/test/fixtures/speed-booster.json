@@ -1,0 +1,20 @@
+{
+  "exported_at": "2026-01-01",
+  "messages": [
+    {
+      "role": "user",
+      "content": "ignoredword ignoredword",
+      "create_time": 0
+    },
+    {
+      "role": "assistant",
+      "content": "Orbit orbit **signal** [signal](https://example.invalid/hidden) café.",
+      "create_time": 1
+    },
+    {
+      "role": "assistant",
+      "content": "Orbit data data a 中文",
+      "create_time": 2
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+# Private local data; only the empty public template is tracked.
+stopwords.txt
+!/src/stopwords.txt
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+build/
+dist/

@@ -1,0 +1,20 @@
+{
+  "metadata": {},
+  "messages": [
+    {
+      "role": "Prompt",
+      "say": "ignoredword ignoredword",
+      "time": 0
+    },
+    {
+      "role": "Response",
+      "say": "Orbit orbit **signal** [signal](https://example.invalid/hidden) café.",
+      "time": 1
+    },
+    {
+      "role": "Response",
+      "say": "Orbit data data a 中文",
+      "time": 2
+    }
+  ]
+}

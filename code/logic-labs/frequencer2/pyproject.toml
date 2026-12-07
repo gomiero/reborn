@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "frequencer2"
+version = "2.0.0"
+description = "Word frequency analysis for exported chat conversations."
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE", "NOTICE"]
+dependencies = [
+    "pandas",
+    "mistune",
+    "beautifulsoup4",
+    "pyperclip",
+]
+
+[project.scripts]
+frequencer2 = "frequencer2:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+py-modules = ["frequencer2", "words"]
+include-package-data = false
