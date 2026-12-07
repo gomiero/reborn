@@ -1,0 +1,17 @@
+# Private local corpus
+/lysander-2_20261204-1454.json
+
+# Generated output in the repository root
+/slides/
+/*-map.md
+
+# Python generated files
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.coverage
+build/
+dist/
